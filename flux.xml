@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+ <channel>
+  <title>AGS – Actu. Gaming Sud</title>
+  <link>https://ags-gaming-sud.alwaysdata.net/</link>
+  <description>L'actualité du jeu vidéo et des studios indépendants dans le Sud.</description>
+  <language>fr-FR</language>
+  <lastBuildDate>Tue, 01 Dec 2026 10:00:00 +0100</lastBuildDate>
+  <atom:link href="https://ags-gaming-sud.alwaysdata.net/flux.xml" rel="self" type="application/rss+xml"/>
+  <image><url>https://ags-gaming-sud.alwaysdata.net/assets/img/icon-144.png</url><title>AGS – Actu. Gaming Sud</title><link>https://ags-gaming-sud.alwaysdata.net/</link></image>
+  <item>
+   <title>Jeux indés : pourquoi le récit revient en force</title>
+   <link>https://ags-gaming-sud.alwaysdata.net/jeu-video/jeux-independants-recit-narratif.html</link>
+   <guid isPermaLink="true">https://ags-gaming-sud.alwaysdata.net/jeu-video/jeux-independants-recit-narratif.html</guid>
+   <description>Du jeu d&#x27;aventure narratif au jeu à choix, les studios indépendants misent sur l&#x27;histoire plutôt que sur l&#x27;action. Décryptage d&#x27;une tendance de fond.</description>
+   <dc:creator>Alexandra Salou</dc:creator>
+   <category>Dossier</category>
+   <pubDate>Tue, 01 Dec 2026 09:00:00 +0100</pubDate>
+   <enclosure url="https://ags-gaming-sud.alwaysdata.net/assets/img/recit-jeux-indes-1200.jpg" type="image/jpeg" length="25490"/>
+  </item>
+  <item>
+   <title>Emotional Game Award 2023 : le studio aixois Flexarion sacré avec Dernier Signal</title>
+   <link>https://ags-gaming-sud.alwaysdata.net/jeu-video/flexarion-dernier-signal-emotional-game-award-2023.html</link>
+   <guid isPermaLink="true">https://ags-gaming-sud.alwaysdata.net/jeu-video/flexarion-dernier-signal-emotional-game-award-2023.html</guid>
+   <description>Le studio indépendant aixois Flexarion remporte l&#x27;Emotional Game Award 2023 avec Dernier Signal, un jeu indé d&#x27;aventure narratif sur une nuit de radio.</description>
+   <dc:creator>Alexandra Salou</dc:creator>
+   <category>Jeu vidéo</category>
+   <pubDate>Sat, 17 Jun 2023 08:30:00 +0200</pubDate>
+   <enclosure url="https://ags-gaming-sud.alwaysdata.net/assets/img/dernier-signal-1200.jpg" type="image/jpeg" length="45296"/>
+  </item>
+ </channel>
+</rss>
